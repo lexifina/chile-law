@@ -1,0 +1,3 @@
+Y por cuanto el H. Congreso Nacional ha aprobado algunas de las observaciones formuladas por el Ejecutivo y desechado otras; por tanto promúlguese y llévese a efecto como Ley de la República y ténganse por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del Artículo 119 de este cuerpo constitucional.
+Santiago, 18 de agosto de 2005.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Francisco Vidal Salinas, Ministro del Interior.- Eduardo Dockendorff Vallejos, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Rodrigo Egaña Baraona, Subsecretario General de la Presidencia.
