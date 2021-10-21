@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que modifica la ley Nº 18.700, orgánica constitucional sobre Votaciones Populares y Escrutinios, para privilegiar la cercanía al domicilio del elector, en la asignación del local de votación, correspondiente al Boletín Nº 12.426-06
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la H. Cámara de Diputadas y Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de la totalidad del proyecto de ley, y por sentencia de 23 de septiembre de 2021, en los autos Rol 11690-21-CPR.
+Se declara:
+1. Que los artículos 1º, 2º y 3º del proyecto de ley que modifica la ley Nº 18.700, Orgánica Constitucional Sobre Votaciones Populares y Escrutinios, para privilegiar la cercanía al domicilio del elector, en la asignación del local de votación, correspondiente al boletín Nº 12.426-06, son conformes con la constitución política a excepción de la frase "a menos que ella tenga un número inferior a nueve electores habilitados para sufragar" contenida en el artículo 2º, Nº 9 del proyecto de ley.
+2. Que es inconstitucional la frase "a menos que ella tenga un número inferior a nueve electores habilitados para sufragar", contenida en el artículo 2º, Nº 9, del proyecto de ley, por lo que debe eliminarse del texto del proyecto remitido a control preventivo de constitucionalidad.
+Santiago, 23 de septiembre de 2021.- María Angélica Barriga Meza, Secretaria.
