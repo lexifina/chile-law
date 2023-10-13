@@ -1,0 +1,1 @@
+Artículo 4° No regirán las normas establecidas en el inciso séptimo del artículo 10 de este Estatuto para el nombramiento de Subdirectores, mientras los Oficiales del Escalafón de Oficiales Penitenciarios no reúnan los requisitos que se exigen en este decreto con fuerza de ley.

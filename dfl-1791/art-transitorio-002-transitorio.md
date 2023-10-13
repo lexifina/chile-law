@@ -1,0 +1,1 @@
+Artículo 2° Salvo las complementaciones que se establecen en el presente Estatuto, el personal de Gendarmería quedará afecto al artículo 29° del decreto ley N° 2879, de 1979 y sus modificaciones posteriores.
