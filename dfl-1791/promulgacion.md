@@ -1,0 +1,2 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Mónica Madariaga Gutiérrez, Ministro de Justicia.- Enrique Seguel Morel, Teniente Coronel, Ministro de Hacienda subrogante.
+Lo que transcribo para su conocimento.- Le saluda atentamente.- Francisco Jose Folch Verdugo, Subsecretario de Justicia.

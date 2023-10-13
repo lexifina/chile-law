@@ -1,0 +1,1 @@
+Artículo 3° Por esta única vez, se encasillará en carácter de titular a todo el personal de planta y contratado que conformará la Planta de Vigilantes Penitenciarios, aun cuando no reúna los requisitos que se establecen en este Estatuto, siempre que existan los cargos vacantes necesarios.
