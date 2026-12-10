@@ -232,3 +232,5 @@ CPR · 79 versions, from 1981-03-11 (latest in force: 2026-04-16) · <https://ww
 | Encabezado | [encabezado.md](encabezado.md) | 1 | 2005-09-22 |
 | Promulgación | [promulgacion.md](promulgacion.md) | 1 | 2005-09-22 |
 | Títulos | [titulos.md](titulos.md) | 6 | 2023-01-17 |
+
+`notes.json` holds the notes LeyChile prints on each provision of today's text (the law and Diario Oficial date behind each passage, and its NOTA notes); see tools/constitution/notes.py.
