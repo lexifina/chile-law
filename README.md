@@ -82,7 +82,7 @@ Cada cambio se atribuye a la ley que lo hizo, con una dirección que no puede ex
 
 Véase [`LICENSE`](LICENSE). Los textos normativos son textos oficiales de la República de Chile, reproducidos con la atribución "Fuente: Biblioteca del Congreso Nacional de Chile, LeyChile (www.bcn.cl/leychile)"; la BCN no publica ninguna licencia para LeyChile, y la ley chilena de propiedad intelectual (Ley 17.336) no excluye expresamente los textos normativos, por lo que aquí no se confirma la situación de estos textos en materia de derecho de autor. Las contribuciones propias de Lexifina (la organización, los mensajes de commit, las tablas y las herramientas) son CC0 1.0.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió Claude Code con Claude Opus 5.5 (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió an AI model con an AI model (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 

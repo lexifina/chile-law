@@ -82,7 +82,7 @@ Each change is credited to the law that made it, with an address that cannot exi
 
 See [`LICENSE`](LICENSE). The legal texts are official texts of the Republic of Chile, reproduced with the attribution "Fuente: Biblioteca del Congreso Nacional de Chile, LeyChile (www.bcn.cl/leychile)"; BCN publishes no licence for LeyChile, and Chile's copyright law (Ley 17.336) has no express exclusion for legal texts, so their copyright status is not confirmed here. Lexifina's own contributions (the arrangement, commit messages, tables and tools) are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
