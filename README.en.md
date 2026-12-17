@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** the Constitution, 14 codes and 367 other laws, decree-laws and decrees with force of law, among them the Código Civil, the Código Penal and the Código del Trabajo, with 4,590 versions in force from 1875 to 2026; 8 of the acts have since been repealed, and their history ends with a version that has no provisions. 32 more versions, due to take effect from 1 December 2026 to 2 April 2029, are on the `futuro` branch. [`data/versions.json`](data/versions.json) lists every act with the day each version took effect; [`data/laws.csv`](data/laws.csv) lists every norm the record names, with its dates.
 
-Each act is a folder named after it (`codigo-trabajo/`, `ley-19628/`, `dl-3500/`), with one file per article, transitory provision and heading: `codigo-trabajo/art-067.md` is art. 67 of the Código del Trabajo, on the feriado anual. Each folder's `README.md` lists its provisions and when each changed.
+Each act is a folder named after it, inside a folder for its kind of norm (`codigos/codigo-trabajo/`, `leyes/ley-19628/`, `decretos-leyes/dl-3500/`, `decretos-con-fuerza-de-ley/dfl-458/`; see [`STRUCTURE.md`](STRUCTURE.md)), with one file per article, transitory provision and heading: `codigos/codigo-trabajo/art-067.md` is art. 67 of the Código del Trabajo, on the feriado anual. Each folder's `README.md` lists its provisions and when each changed.
 
 The text is in Spanish, as LeyChile publishes it, one paragraph per line, with LeyChile's amendment notes and BCN's editorial notes left out.
 
@@ -21,9 +21,9 @@ The text is in Spanish, as LeyChile publishes it, one paragraph per line, with L
 
 | Question | Command |
 | --- | --- |
-| Every change to art. 67 of the Código del Trabajo | `git log -p --word-diff -- codigo-trabajo/art-067.md` |
-| Which law wrote each paragraph of art. 67? | `git blame codigo-trabajo/art-067.md` |
-| Every version of the Código del Trabajo, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- codigo-trabajo ":^codigo-trabajo/README.md"` |
+| Every change to art. 67 of the Código del Trabajo | `git log --follow -p --word-diff -- codigos/codigo-trabajo/art-067.md` |
+| Which law wrote each paragraph of art. 67? | `git blame codigos/codigo-trabajo/art-067.md` |
+| Every version of the Código del Trabajo, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- codigos/codigo-trabajo codigo-trabajo ":^*/README.md"` |
 | Art. 67 as in force on 1 January 2010 | `python tools/en_vigor_el.py 2010-01-01 codigo-trabajo 67` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add chile/national/acts
-python3 tools/law.py show 2026-01-01 chile/national/acts/codigo-trabajo/art-067.md
+python3 tools/law.py show 2026-01-01 chile/national/acts/codigos/codigo-trabajo/art-067.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

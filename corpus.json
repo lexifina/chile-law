@@ -15,7 +15,7 @@
  "record_note": "Publisher: Biblioteca del Congreso Nacional (LeyChile).",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "file": "(?:(?:codigos|leyes|decretos-leyes|decretos-con-fuerza-de-ley|otras)/)?([^/]+)/art-0*([0-9]+)\\.md",
   "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
  }
 }

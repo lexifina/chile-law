@@ -13,7 +13,7 @@ Forma parte de [lexifina/global-law](https://github.com/lexifina/global-law), un
 
 **Qué contiene ahora:** la Constitución, 14 códigos y otras 367 leyes, decretos leyes y decretos con fuerza de ley, entre ellos el Código Civil, el Código Penal y el Código del Trabajo, con 4.590 versiones vigentes desde 1875 hasta 2026; 8 de esas normas fueron derogadas después, y su historia termina con una versión sin disposiciones. Otras 32 versiones, que entrarán en vigencia entre el 1 de diciembre de 2026 y el 2 de abril de 2029, están en la rama `futuro`. [`data/versions.json`](data/versions.json) enumera cada norma con el día en que entró en vigencia cada versión; [`data/laws.csv`](data/laws.csv) enumera todas las normas que el registro menciona, con sus fechas.
 
-Cada norma es una carpeta con su nombre (`codigo-trabajo/`, `ley-19628/`, `dl-3500/`), con un archivo por artículo, disposición transitoria y encabezado: `codigo-trabajo/art-067.md` es el art. 67 del Código del Trabajo, sobre el feriado anual. El `README.md` de cada carpeta enumera sus disposiciones y cuándo cambió cada una.
+Cada norma es una carpeta con su nombre, dentro de una carpeta por tipo de norma (`codigos/codigo-trabajo/`, `leyes/ley-19628/`, `decretos-leyes/dl-3500/`, `decretos-con-fuerza-de-ley/dfl-458/`; véase [`STRUCTURE.md`](STRUCTURE.md)), con un archivo por artículo, disposición transitoria y encabezado: `codigos/codigo-trabajo/art-067.md` es el art. 67 del Código del Trabajo, sobre el feriado anual. El `README.md` de cada carpeta enumera sus disposiciones y cuándo cambió cada una.
 
 El texto está en español, tal como lo publica LeyChile, un párrafo por línea, sin las notas de modificación de LeyChile ni las notas editoriales de la BCN.
 
@@ -21,9 +21,9 @@ El texto está en español, tal como lo publica LeyChile, un párrafo por línea
 
 | Pregunta | Comando |
 | --- | --- |
-| Todos los cambios del art. 67 del Código del Trabajo | `git log -p --word-diff -- codigo-trabajo/art-067.md` |
-| ¿Qué ley escribió cada párrafo del art. 67? | `git blame codigo-trabajo/art-067.md` |
-| Todas las versiones del Código del Trabajo, con el día en que entró en vigencia cada una | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- codigo-trabajo ":^codigo-trabajo/README.md"` |
+| Todos los cambios del art. 67 del Código del Trabajo | `git log --follow -p --word-diff -- codigos/codigo-trabajo/art-067.md` |
+| ¿Qué ley escribió cada párrafo del art. 67? | `git blame codigos/codigo-trabajo/art-067.md` |
+| Todas las versiones del Código del Trabajo, con el día en que entró en vigencia cada una | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- codigos/codigo-trabajo codigo-trabajo ":^*/README.md"` |
 | El art. 67 vigente al 1 de enero de 2010 | `python tools/en_vigor_el.py 2010-01-01 codigo-trabajo 67` |
 
 **Fuera de git**, también alojamos este registro de forma pública y gratuita:
@@ -40,7 +40,7 @@ Ambos asistentes leen el registro a través del conector gratuito Global law (MC
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add chile/national/acts
-python3 tools/law.py show 2026-01-01 chile/national/acts/codigo-trabajo/art-067.md
+python3 tools/law.py show 2026-01-01 chile/national/acts/codigos/codigo-trabajo/art-067.md
 ```
 
 Abierto en Claude Code, Cursor, VS Code o Codex, el clon también inicia un servidor MCP local con las mismas herramientas ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
